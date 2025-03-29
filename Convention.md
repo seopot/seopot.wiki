@@ -16,3 +16,16 @@ Tag Name | Description
 [Rename] | 파일 혹은 폴더명을 수정하거나 옮기는 작업만인 경우
 [Remove] | 파일을 삭제하는 작업만 수행한 경우
 
+## Naming Convention
+TYPE | EXAMPLE
+-- | --
+상수(Constant) | SCREAMING_SNAKE_CASE (MAX_VALUE, API_URL)
+Boolean 변수 | is접두사 (isActive, hasError)
+일반 변수 | camelCase 사용 (userName, itemList)
+배열 | 복수형 사용 (users, items)
+객체 | 단수형 사용 (user, item)
+이벤트 핸들러 | handle 접두사 (handleSubmit)
+비동기 함수 | fetch 접두사 (fetchData, loadUser)
+타입스크립트 | type
+
+
