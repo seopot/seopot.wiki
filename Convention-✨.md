@@ -1,4 +1,4 @@
-## Commit Message Convention
+## Commit Message Convention 
 
 Tag Name | Description
 -- | --
