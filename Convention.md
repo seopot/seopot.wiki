@@ -28,4 +28,26 @@ Boolean 변수 | is접두사 (isActive)
 비동기 함수 | fetch 접두사 (fetchDat)
 타입스크립트 | type
 
+## Tailwind 
+
+|순서|의미|대표되는 속성|
+|:---:|:---:|:---|
+|1|레이아웃|display,  visibility, overflow, float, clear, position, top, right, bottom, left, z-index|
+|2|BOX|width, height, margin, padding, border|
+|3|배경|background|
+|4|폰트|font, color, letter-spacing, text-align, text-decoration, text-indent, vertical-align, white-space|
+|5|기타|위에 언급되지 않은 나머지 속성들로 폰트의 관련 속성 이후에 선언하며, 기타 속성 내의 선언 순서는 무관함|
+
+
+## import 
+| 순서 | 항목 | 예시 |
+|:---:|:---:|:---:|
+| 1 | React, Next.js, 그리고 다른 외부 라이브러리 | `import React from 'react';` |
+| 2 | `@/`로 시작하는 내부 모듈 (hooks, stores 등) | `import useAuth from '@/hooks/useAuth';` |
+| 3 | `@common/`으로 시작하는 공통 컴포넌트 | `import Button from '@common/Button';` |
+| 4 | `@images/`로 시작하는 이미지 파일 | `import Logo from '@images/logo.png';` |
+| 5 | 상대 경로 import | `import utils from '../utils';` |
+| 6 | CSS 파일 | `import styles from './Button.module.css';` |
+| 7 | 사이드 이펙트 import | `import 'styles/global.css';` |
+| 8 | 타입과 상수 파일 | `import { UserType } from '@/types';` |
 
